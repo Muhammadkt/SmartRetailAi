@@ -1,0 +1,17 @@
+apiVersion: v1
+kind: Service
+
+metadata:
+  name: smart-retail-ai-service
+
+spec:
+
+  selector:
+    app: smart-retail-ai
+
+  ports:
+
+  - port: 80
+    targetPort: 8000
+
+  type: LoadBalancer

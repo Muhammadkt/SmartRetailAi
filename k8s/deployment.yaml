@@ -1,0 +1,31 @@
+apiVersion: apps/v1
+kind: Deployment
+
+metadata:
+  name: smart-retail-ai
+
+spec:
+
+  replicas: 2
+
+  selector:
+    matchLabels:
+      app: smart-retail-ai
+
+  template:
+
+    metadata:
+      labels:
+        app: smart-retail-ai
+
+    spec:
+
+      containers:
+
+      - name: smart-retail-ai
+
+        image: smart-retail-ai:latest
+
+        ports:
+
+        - containerPort: 8000

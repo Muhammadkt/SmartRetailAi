@@ -1,0 +1,18 @@
+version: "3.9"
+
+services:
+
+  smart-retail-ai:
+
+    build: .
+
+    container_name: smart-retail-ai
+
+    ports:
+      - "8000:8000"
+
+    volumes:
+      - .:/app
+
+    environment:
+      - PYTHONUNBUFFERED=1

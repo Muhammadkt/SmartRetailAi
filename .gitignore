@@ -1,0 +1,38 @@
+# Data (do not commit raw/processed data — regenerate via data_generation/ or document source)
+data/raw/*.csv
+data/processed/
+*.parquet
+*.crc
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+venv_new/
+
+# Model artifacts (large binaries — consider Git LFS or GitHub Releases instead)
+*.pt
+*.zip
+models/*/stages/
+models/*/metadata/
+
+# Office temp/lock files
+~$*.docx
+~$*.doc
+
+# Editor / OS
+.DS_Store
+.vscode/
+.idea/
+
+# Misc tool metadata
+.sixth/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Logs
+*.log
